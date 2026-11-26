@@ -1,0 +1,5 @@
+<%-- Fragmento incluido en las páginas internas: barra superior con el docente --%>
+<header class="barra">
+  <a class="marca" href="${pageContext.request.contextPath}/estudiantes"><span class="logo">P</span> PLEX PLAY <small>Panel docente</small></a>
+  <span>Hola, <c:out value="${sessionScope.docente}"/> &middot; <a href="${pageContext.request.contextPath}/salir">Salir</a></span>
+</header>
