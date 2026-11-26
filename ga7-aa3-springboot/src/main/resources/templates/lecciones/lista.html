@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Lecciones')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra('lecciones')}"></header>
+<main class="contenido">
+  <div class="fila">
+    <h1>Lecciones</h1>
+    <a class="boton" th:href="@{/lecciones/nueva}">+ Nueva lección</a>
+  </div>
+  <div th:replace="~{fragmentos :: avisos}"></div>
+  <table>
+    <thead><tr><th>Código</th><th>Título</th><th>Idioma</th><th>Nivel</th><th>Unidad</th><th>Minutos</th><th>XP</th><th>Acciones</th></tr></thead>
+    <tbody>
+      <tr th:each="l : ${lecciones}">
+        <td><code th:text="${l.codigo}">a1-saluer</code></td>
+        <td th:text="${l.titulo}">Saludar</td>
+        <td th:text="${l.idioma == 'fr'} ? 'Francés' : 'Inglés'">Francés</td>
+        <td><span class="nivel" th:text="${l.nivel}">A1</span></td>
+        <td th:text="${l.unidad}">1</td>
+        <td th:text="${l.minutosEstimados} + ' min'">12</td>
+        <td th:text="${l.xp}">20</td>
+        <td class="acciones">
+          <a th:href="@{/lecciones/{id}/editar(id=${l.id})}">Editar</a>
+          <form method="post" th:action="@{/lecciones/{id}/eliminar(id=${l.id})}" onsubmit="return confirm('¿Eliminar esta lección?');">
+            <button type="submit" class="enlace peligro">Eliminar</button>
+          </form>
+        </td>
+      </tr>
+      <tr th:if="${#lists.isEmpty(lecciones)}"><td colspan="8">Todavía no hay lecciones.</td></tr>
+    </tbody>
+  </table>
+  <p class="nota" th:text="${#lists.size(lecciones)} + ' lección(es)'"></p>
+</main>
+</body>
+</html>

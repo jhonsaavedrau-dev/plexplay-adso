@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Progreso del estudiante')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra('progreso')}"></header>
+<main class="contenido">
+  <p><a th:href="@{/progreso}">‹ Volver al progreso del grupo</a></p>
+  <h1 th:text="${resumen.estudiante.nombreCompleto}">Estudiante</h1>
+  <p class="texto-suave" th:text="${resumen.estudiante.grupo}"></p>
+  <div class="datos">
+    <div class="tarjeta"><span>Intentos</span><strong th:text="${resumen.intentos}"></strong></div>
+    <div class="tarjeta"><span>Lecciones aprobadas</span><strong th:text="${resumen.aprobadas}"></strong></div>
+    <div class="tarjeta"><span>XP ganado</span><strong th:text="${resumen.xpGanado}"></strong></div>
+    <div class="tarjeta"><span>Promedio</span><strong th:text="${resumen.intentos > 0} ? ${#numbers.formatDecimal(resumen.promedio, 1, 1)} : '-'"></strong></div>
+  </div>
+  <h2>Historial de intentos</h2>
+  <table>
+    <thead><tr><th>Fecha</th><th>Lección</th><th>Nivel</th><th>Puntaje</th><th>Tiempo</th><th>Resultado</th></tr></thead>
+    <tbody>
+      <tr th:each="i : ${intentos}">
+        <td th:text="${#temporals.format(i.fecha, 'dd/MM/yyyy')}"></td>
+        <td th:text="${i.leccion.codigo} + ' · ' + ${i.leccion.titulo}"></td>
+        <td th:text="${i.leccion.nivel}"></td>
+        <td th:text="${i.puntaje}"></td>
+        <td th:text="${i.segundos / 60} + ' min ' + ${i.segundos % 60} + ' s'"></td>
+        <td><span class="estado" th:classappend="${i.aprobado} ? 'bien' : 'mal'" th:text="${i.aprobado} ? 'Aprobada' : 'No aprobada'"></span></td>
+      </tr>
+      <tr th:if="${#lists.isEmpty(intentos)}"><td colspan="6">Este estudiante todavía no tiene intentos.</td></tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>

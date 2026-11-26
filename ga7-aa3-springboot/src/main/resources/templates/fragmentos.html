@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<!-- Fragmentos reutilizables: cabecera HTML, barra de navegación y avisos -->
+<head th:fragment="cabeza(titulo)">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="${titulo} + ' | Panel docente PLEX PLAY'">Panel docente</title>
+  <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+<header class="barra" th:fragment="barra(activa)">
+  <a class="marca" th:href="@{/progreso}"><span class="logo">P</span> PLEX PLAY <small>Panel docente</small></a>
+  <nav>
+    <a th:href="@{/progreso}" th:classappend="${activa == 'progreso'} ? 'activa'">Progreso</a>
+    <a th:href="@{/lecciones}" th:classappend="${activa == 'lecciones'} ? 'activa'">Lecciones</a>
+    <a th:href="@{/intentos/nuevo}" th:classappend="${activa == 'intento'} ? 'activa'">Registrar intento</a>
+  </nav>
+</header>
+<div th:fragment="avisos">
+  <p class="aviso exito" role="status" th:if="${exito}" th:text="${exito}"></p>
+  <p class="aviso error" role="alert" th:if="${error}" th:text="${error}"></p>
+</div>
+</body>
+</html>

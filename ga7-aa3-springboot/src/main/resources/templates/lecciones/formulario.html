@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza(${leccion.id == null} ? 'Nueva lección' : 'Editar lección')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra('lecciones')}"></header>
+<main class="contenido estrecho">
+  <h1 th:text="${leccion.id == null} ? 'Nueva lección' : 'Editar lección'">Nueva lección</h1>
+  <!-- th:object enlaza el formulario con el objeto Leccion; th:field llena y nombra cada campo -->
+  <form method="post" th:action="@{/lecciones}" th:object="${leccion}" class="tarjeta formulario" novalidate>
+    <p class="aviso error" role="alert" th:if="${#fields.hasAnyErrors()}">Revisa los campos marcados.</p>
+    <input type="hidden" th:field="*{id}">
+    <div class="dos">
+      <div>
+        <label for="codigo">Código</label>
+        <input id="codigo" th:field="*{codigo}" maxlength="30" placeholder="a1-saluer" th:errorclass="invalido">
+        <small class="error-campo" th:errors="*{codigo}"></small>
+      </div>
+      <div>
+        <label for="unidad">Unidad</label>
+        <input id="unidad" th:field="*{unidad}" type="number" th:errorclass="invalido">
+        <small class="error-campo" th:errors="*{unidad}"></small>
+      </div>
+    </div>
+    <label for="titulo">Título</label>
+    <input id="titulo" th:field="*{titulo}" maxlength="80" th:errorclass="invalido">
+    <small class="error-campo" th:errors="*{titulo}"></small>
+    <div class="dos">
+      <div>
+        <label for="idioma">Idioma</label>
+        <select id="idioma" th:field="*{idioma}">
+          <option value="fr">Francés</option>
+          <option value="en">Inglés</option>
+        </select>
+        <small class="error-campo" th:errors="*{idioma}"></small>
+      </div>
+      <div>
+        <label for="nivel">Nivel</label>
+        <select id="nivel" th:field="*{nivel}">
+          <option th:each="n : ${ {'A1','A2','B1','B2','C1'} }" th:value="${n}" th:text="${n}"></option>
+        </select>
+        <small class="error-campo" th:errors="*{nivel}"></small>
+      </div>
+    </div>
+    <div class="dos">
+      <div>
+        <label for="minutosEstimados">Duración (minutos)</label>
+        <input id="minutosEstimados" th:field="*{minutosEstimados}" type="number" th:errorclass="invalido">
+        <small class="error-campo" th:errors="*{minutosEstimados}"></small>
+      </div>
+      <div>
+        <label for="xp">XP que otorga</label>
+        <input id="xp" th:field="*{xp}" type="number" th:errorclass="invalido">
+        <small class="error-campo" th:errors="*{xp}"></small>
+      </div>
+    </div>
+    <div class="fila">
+      <button type="submit" class="boton">Guardar</button>
+      <a class="boton secundario" th:href="@{/lecciones}">Cancelar</a>
+    </div>
+  </form>
+</main>
+</body>
+</html>

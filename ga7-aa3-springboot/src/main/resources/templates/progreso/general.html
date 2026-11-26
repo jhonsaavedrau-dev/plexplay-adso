@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Progreso')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra('progreso')}"></header>
+<main class="contenido">
+  <div class="fila">
+    <h1>Progreso de los estudiantes</h1>
+    <a class="boton" th:href="@{/intentos/nuevo}">+ Registrar intento</a>
+  </div>
+  <div th:replace="~{fragmentos :: avisos}"></div>
+  <table>
+    <thead><tr><th>Estudiante</th><th>Grupo</th><th>Intentos</th><th>Lecciones aprobadas</th><th>XP ganado</th><th>Promedio</th><th></th></tr></thead>
+    <tbody>
+      <tr th:each="r : ${resumenes}">
+        <td th:text="${r.estudiante.nombreCompleto}"></td>
+        <td th:text="${r.estudiante.grupo}"></td>
+        <td th:text="${r.intentos}"></td>
+        <td th:text="${r.aprobadas}"></td>
+        <td th:text="${r.xpGanado} + ' XP'"></td>
+        <td><span class="nota-num" th:classappend="${r.promedio >= 70} ? 'bien' : (${r.intentos > 0} ? 'mal' : '')"
+                  th:text="${r.intentos > 0} ? ${#numbers.formatDecimal(r.promedio, 1, 1)} : '-'"></span></td>
+        <td><a th:href="@{/progreso/{id}(id=${r.estudiante.id})}">Ver detalle</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Intentos recientes</h2>
+  <table>
+    <thead><tr><th>Fecha</th><th>Estudiante</th><th>Lección</th><th>Puntaje</th><th>Resultado</th></tr></thead>
+    <tbody>
+      <tr th:each="i : ${recientes}">
+        <td th:text="${#temporals.format(i.fecha, 'dd/MM/yyyy')}"></td>
+        <td th:text="${i.estudiante.nombreCompleto}"></td>
+        <td th:text="${i.leccion.titulo}"></td>
+        <td th:text="${i.puntaje}"></td>
+        <td><span class="estado" th:classappend="${i.aprobado} ? 'bien' : 'mal'" th:text="${i.aprobado} ? 'Aprobada' : 'No aprobada'"></span></td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>

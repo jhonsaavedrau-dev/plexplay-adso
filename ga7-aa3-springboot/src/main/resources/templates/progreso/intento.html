@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragmentos :: cabeza('Registrar intento')}"></head>
+<body>
+<header th:replace="~{fragmentos :: barra('intento')}"></header>
+<main class="contenido estrecho">
+  <h1>Registrar intento</h1>
+  <p class="texto-suave">Anota el resultado de un estudiante en una lección. Se aprueba con 70 o más.</p>
+  <form method="post" th:action="@{/intentos}" th:object="${intento}" class="tarjeta formulario" novalidate>
+    <p class="aviso error" role="alert" th:if="${#fields.hasAnyErrors()}">Revisa los campos marcados.</p>
+    <label for="estudiante">Estudiante</label>
+    <select id="estudiante" th:field="*{estudiante}" th:errorclass="invalido">
+      <option value="">Elige un estudiante</option>
+      <option th:each="e : ${estudiantes}" th:value="${e.id}" th:text="${e.nombreCompleto} + ' · ' + ${e.grupo}"></option>
+    </select>
+    <small class="error-campo" th:errors="*{estudiante}"></small>
+
+    <label for="leccion">Lección</label>
+    <select id="leccion" th:field="*{leccion}" th:errorclass="invalido">
+      <option value="">Elige una lección</option>
+      <option th:each="l : ${lecciones}" th:value="${l.id}" th:text="${l.codigo} + ' · ' + ${l.titulo}"></option>
+    </select>
+    <small class="error-campo" th:errors="*{leccion}"></small>
+
+    <div class="tres">
+      <div>
+        <label for="fecha">Fecha</label>
+        <input id="fecha" th:field="*{fecha}" type="date" th:errorclass="invalido">
+        <small class="error-campo" th:errors="*{fecha}"></small>
+      </div>
+      <div>
+        <label for="puntaje">Puntaje (0 a 100)</label>
+        <input id="puntaje" th:field="*{puntaje}" type="number" th:errorclass="invalido">
+        <small class="error-campo" th:errors="*{puntaje}"></small>
+      </div>
+      <div>
+        <label for="segundos">Tiempo (segundos)</label>
+        <input id="segundos" th:field="*{segundos}" type="number" th:errorclass="invalido">
+        <small class="error-campo" th:errors="*{segundos}"></small>
+      </div>
+    </div>
+    <div class="fila">
+      <button type="submit" class="boton">Registrar</button>
+      <a class="boton secundario" th:href="@{/progreso}">Cancelar</a>
+    </div>
+  </form>
+</main>
+</body>
+</html>
