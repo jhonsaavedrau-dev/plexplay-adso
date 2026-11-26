@@ -1,0 +1,27 @@
+# Compilación
+target/
+build/
+out/
+*.class
+
+# Bases de datos locales (se crean al ejecutar)
+*.mv.db
+*.trace.db
+datos/
+
+# Node
+node_modules/
+dist/
+
+# Entorno y secretos: nunca se suben
+.env
+.env.*
+*.properties.local
+credenciales.properties
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
