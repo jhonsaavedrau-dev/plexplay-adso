@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hola PLEX PLAY</string>
+    <string name="titulo">¡Hola, PLEX PLAY!</string>
+    <string name="subtitulo">Mi primera aplicación Android\nTecnólogo ADSO · Ficha 3186664</string>
+    <string name="pista_nombre">Escribe tu nombre</string>
+    <string name="saludar">Saludar</string>
+    <string name="mensaje_inicial">Bienvenido a la app de práctica de idiomas</string>
+    <string name="saludo">¡Bonjour, %1$s! Hoy practicamos francés.</string>
+    <string name="falta_nombre">Primero escribe tu nombre.</string>
+</resources>

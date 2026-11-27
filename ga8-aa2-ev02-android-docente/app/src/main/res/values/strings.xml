@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PLEX PLAY Docente</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="usuario">Usuario</string>
+    <string name="clave">Contraseña</string>
+    <string name="estudiantes">Estudiantes</string>
+    <string name="registrar">+ Registrar estudiante</string>
+    <string name="guardar">Guardar</string>
+    <string name="salir">Salir</string>
+    <string name="todos_los_grupos">Todos los grupos</string>
+    <string name="cargando">Cargando…</string>
+</resources>

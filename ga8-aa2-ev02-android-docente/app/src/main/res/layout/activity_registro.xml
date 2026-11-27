@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView style="@style/Titulo" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Registrar estudiante" />
+
+        <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Nombre completo" />
+        <EditText android:id="@+id/campo_nombre" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="textPersonName" android:maxLength="80" />
+        <TextView android:id="@+id/error_nombre" style="@style/Error" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone" />
+
+        <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Correo" />
+        <EditText android:id="@+id/campo_correo" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="textEmailAddress" android:maxLength="100" />
+        <TextView android:id="@+id/error_correo" style="@style/Error" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone" />
+
+        <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Fecha de nacimiento (AAAA-MM-DD)" />
+        <EditText android:id="@+id/campo_fecha" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:inputType="date" android:maxLength="10" />
+        <TextView android:id="@+id/error_fecha" style="@style/Error" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone" />
+
+        <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Grupo" />
+        <Spinner android:id="@+id/campo_grupo" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView android:id="@+id/error_general" style="@style/Error" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginTop="10dp" android:visibility="gone" />
+
+        <Button android:id="@+id/boton_guardar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:backgroundTint="@color/azul" android:textColor="#FFFFFF" android:text="@string/guardar" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,35 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'co.plexplay.docente'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'co.plexplay.docente'
+        minSdk 26          // Android 8.0: necesario para java.time
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        // URL de la API (GA7-AA5-EV03). 10.0.2.2 es el computador visto desde el emulador.
+        buildConfigField 'String', 'API_URL', '"' + (System.getenv('PLX_API_URL') ?: 'http://10.0.2.2:8084') + '"'
+    }
+
+    buildFeatures { buildConfig true }
+
+    buildTypes {
+        release { minifyEnabled false }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions { unitTests.returnDefaultValues = true }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    // En las pruebas locales org.json de Android viene vacío; se usa la implementación real
+    testImplementation 'org.json:json:20240303'
+}

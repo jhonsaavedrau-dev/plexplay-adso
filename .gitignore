@@ -25,3 +25,10 @@ Thumbs.db
 .idea/
 .vscode/
 *.iml
+
+# Android
+local.properties
+.gradle/
+*.apk
+!entregables/*.apk
+captures/

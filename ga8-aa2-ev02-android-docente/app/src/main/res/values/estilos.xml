@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul">#1F4FD1</color>
+    <color name="azul_oscuro">#14307F</color>
+    <color name="verde">#1F9D55</color>
+    <color name="rojo">#C62828</color>
+    <color name="fondo">#F4F6FB</color>
+    <color name="texto">#1D2433</color>
+    <color name="suave">#667085</color>
+
+    <style name="Tema" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">@color/azul_oscuro</item>
+        <item name="android:colorPrimaryDark">@color/azul_oscuro</item>
+        <item name="android:colorAccent">@color/azul</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+
+    <style name="Titulo">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/azul_oscuro</item>
+    </style>
+
+    <style name="Etiqueta">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:layout_marginTop">14dp</item>
+    </style>
+
+    <style name="Error">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/rojo</item>
+    </style>
+</resources>
