@@ -87,6 +87,11 @@ class ApiTest {
                 .andExpect(jsonPath("$.datos.nombreCompleto").exists())
                 .andExpect(jsonPath("$.datos.correo").exists())
                 .andExpect(jsonPath("$.datos.fechaNacimiento").exists());
+        // DEF-002 (GA9): un correo sin extensión de dominio también se rechaza
+        mvc.perform(con(json(post("/api/estudiantes"),
+                        "{\"nombreCompleto\":\"Mateo Suárez Gil\",\"correo\":\"mateo@correo\",\"fechaNacimiento\":\"2004-05-01\",\"idGrupo\":1}")))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.datos.correo").exists());
         mvc.perform(con(json(post("/api/estudiantes"),
                         "{\"nombreCompleto\":\"Otro Nombre\",\"correo\":\"laura.mendez@ejemplo.co\",\"fechaNacimiento\":\"2003-01-01\",\"idGrupo\":1}")))
                 .andExpect(status().isConflict());

@@ -2,6 +2,16 @@ import { useEffect, useState } from "react";
 
 const VACIO = { nombreCompleto: "", correo: "", fechaNacimiento: "", idGrupo: "" };
 
+/**
+ * Fecha de hoy en la zona horaria del equipo, como "AAAA-MM-DD".
+ * (new Date("AAAA-MM-DD") se interpreta en UTC; en Colombia, UTC-5, eso dejaba pasar
+ * la fecha de hoy como si fuera pasada. Defecto DEF-001 de las pruebas de GA9.)
+ */
+function hoyLocal() {
+  const h = new Date();
+  return `${h.getFullYear()}-${String(h.getMonth() + 1).padStart(2, "0")}-${String(h.getDate()).padStart(2, "0")}`;
+}
+
 /** Reglas de validación del lado del cliente (las mismas que valida la API). */
 export function validar(d) {
   const errores = {};
@@ -12,7 +22,7 @@ export function validar(d) {
   }
   if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(d.correo.trim())) errores.correo = "Escribe un correo válido.";
   if (!d.fechaNacimiento) errores.fechaNacimiento = "Elige la fecha de nacimiento.";
-  else if (new Date(d.fechaNacimiento) >= new Date()) errores.fechaNacimiento = "La fecha debe estar en el pasado.";
+  else if (d.fechaNacimiento >= hoyLocal()) errores.fechaNacimiento = "La fecha debe estar en el pasado.";
   if (!d.idGrupo) errores.idGrupo = "Elige un grupo.";
   return errores;
 }

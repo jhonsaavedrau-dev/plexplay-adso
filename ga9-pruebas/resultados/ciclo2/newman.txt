@@ -1,0 +1,170 @@
+(node:7820) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+newman
+
+PLEX PLAY - API del panel docente (GA7-AA5-EV04)
+
+□ 1. Autenticación
+└ Registro del docente
+  POST http://localhost:8084/api/auth/registro [201 Created, 415B, 361ms]
+  √  201 o 409
+
+└ Sin token: 401
+  GET http://localhost:8084/api/estudiantes [401 Unauthorized, 437B, 14ms]
+  √  Responde 401
+
+└ Login (guarda el token)
+  POST http://localhost:8084/api/auth/login [200 OK, 494B, 209ms]
+  √  Responde 200
+  √  Trae token Bearer
+
+└ Quién soy
+  GET http://localhost:8084/api/auth/yo [200 OK, 393B, 22ms]
+  √  Responde 200
+  √  datos.usuario = profe.laura
+
+□ 2. Grupos
+└ Listar grupos
+  GET http://localhost:8084/api/grupos [200 OK, 635B, 24ms]
+  √  Responde 200
+
+└ Crear grupo
+  POST http://localhost:8084/api/grupos [201 Created, 438B, 89ms]
+  √  Responde 201
+
+└ Actualizar grupo
+  PUT http://localhost:8084/api/grupos/4 [200 OK, 439B, 46ms]
+  √  Responde 200
+
+└ Grupo con nivel inválido: 400
+  POST http://localhost:8084/api/grupos [400 Bad Request, 436B, 25ms]
+  √  Responde 400
+  √  Trae el error de datos.idioma
+  √  Trae el error de datos.nivel
+
+└ Eliminar grupo con estudiantes: 409
+  DELETE http://localhost:8084/api/grupos/1 [409 Conflict, 369B, 30ms]
+  √  Responde 409
+
+└ Eliminar grupo vacío
+  DELETE http://localhost:8084/api/grupos/4 [200 OK, 329B, 41ms]
+  √  Responde 200
+
+└ Grupo que no existe: 404
+  GET http://localhost:8084/api/grupos/9999 [404 Not Found, 345B, 14ms]
+  √  Responde 404
+
+□ 3. Estudiantes
+└ Listar estudiantes del grupo 1
+  GET http://localhost:8084/api/estudiantes?grupo=1 [200 OK, 889B, 75ms]
+  √  Responde 200
+
+└ Registrar estudiante
+  POST http://localhost:8084/api/estudiantes [201 Created, 624B, 76ms]
+  √  Responde 201
+
+└ Estudiante con datos inválidos: 400
+  POST http://localhost:8084/api/estudiantes [400 Bad Request, 570B, 17ms]
+  √  Responde 400
+  √  Trae el error de datos.nombreCompleto
+  √  Trae el error de datos.correo
+  √  Trae el error de datos.fechaNacimiento
+
+└ Fecha con formato inválido: 400
+  POST http://localhost:8084/api/estudiantes [400 Bad Request, 409B, 17ms]
+  √  Responde 400
+
+└ Correo repetido: 409
+  POST http://localhost:8084/api/estudiantes [409 Conflict, 385B, 35ms]
+  √  Responde 409
+
+└ Actualizar estudiante
+  PUT http://localhost:8084/api/estudiantes/5 [200 OK, 620B, 30ms]
+  √  Responde 200
+  √  datos.grupo.id = 2
+
+└ Eliminar estudiante
+  DELETE http://localhost:8084/api/estudiantes/5 [200 OK, 334B, 22ms]
+  √  Responde 200
+
+□ 4. Lecciones
+└ Lecciones de francés A1
+  GET http://localhost:8084/api/lecciones?idioma=fr&nivel=A1 [200 OK, 927B, 30ms]
+  √  Responde 200
+
+└ Lección con código inválido: 400
+  POST http://localhost:8084/api/lecciones [400 Bad Request, 428B, 44ms]
+  √  Responde 400
+  √  Trae el error de datos.codigo
+
+└ Crear lección
+  POST http://localhost:8084/api/lecciones [201 Created, 529B, 26ms]
+  √  Responde 201
+
+└ Actualizar lección
+  PUT http://localhost:8084/api/lecciones/6 [200 OK, 542B, 26ms]
+  √  Responde 200
+  √  datos.xp = 18
+
+└ Eliminar lección con intentos: 409
+  DELETE http://localhost:8084/api/lecciones/1 [409 Conflict, 387B, 15ms]
+  √  Responde 409
+
+└ Eliminar lección nueva
+  DELETE http://localhost:8084/api/lecciones/6 [200 OK, 332B, 18ms]
+  √  Responde 200
+
+□ 5. Intentos y progreso
+└ Registrar intento aprobado
+  POST http://localhost:8084/api/intentos [201 Created, 1.03kB, 40ms]
+  √  Responde 201
+  √  mensaje = Intento registrado: lección aprobada.
+
+└ Intento inválido: 400
+  POST http://localhost:8084/api/intentos [400 Bad Request, 494B, 11ms]
+  √  Responde 400
+  √  Trae el error de datos.fecha
+  √  Trae el error de datos.puntaje
+  √  Trae el error de datos.segundos
+
+└ Historial de intentos
+  GET http://localhost:8084/api/estudiantes/1/intentos [200 OK, 2.36kB, 28ms]
+  √  Responde 200
+
+└ Progreso de un estudiante
+  GET http://localhost:8084/api/estudiantes/1/progreso [200 OK, 524B, 32ms]
+  √  Responde 200
+  √  datos.leccionesAprobadas = 2
+  √  datos.xpGanado = 35
+
+└ Progreso del grupo
+  GET http://localhost:8084/api/grupos/1/progreso [200 OK, 750B, 39ms]
+  √  Responde 200
+
+└ Cerrar sesión
+  POST http://localhost:8084/api/auth/salir [200 OK, 329B, 17ms]
+  √  Responde 200
+
+└ Token cerrado ya no sirve: 401
+  GET http://localhost:8084/api/grupos [401 Unauthorized, 437B, 7ms]
+  √  Responde 401
+
+┌─────────────────────────┬───────────────────┬──────────────────┐
+│                         │          executed │           failed │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              iterations │                 1 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│                requests │                31 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│            test-scripts │                31 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│      prerequest-scripts │                 3 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              assertions │                47 │                0 │
+├─────────────────────────┴───────────────────┴──────────────────┤
+│ total run duration: 4s                                         │
+├────────────────────────────────────────────────────────────────┤
+│ total data received: 9.8kB (approx)                            │
+├────────────────────────────────────────────────────────────────┤
+│ average response time: 47ms [min: 7ms, max: 361ms, s.d.: 67ms] │
+└────────────────────────────────────────────────────────────────┘

@@ -117,12 +117,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1904,
+                      "duration": 2846,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:00.695Z",
+                      "startTime": "2026-11-27T21:34:31.162Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -162,12 +162,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 948,
+                      "duration": 1990,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:02.793Z",
+                      "startTime": "2026-11-27T21:34:34.200Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -207,12 +207,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 717,
+                      "duration": 1790,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:03.765Z",
+                      "startTime": "2026-11-27T21:34:36.211Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -252,12 +252,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1192,
+                      "duration": 2360,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:04.505Z",
+                      "startTime": "2026-11-27T21:34:38.017Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -297,12 +297,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1198,
+                      "duration": 2332,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:05.715Z",
+                      "startTime": "2026-11-27T21:34:40.401Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -342,12 +342,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 37,
+                      "duration": 40,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:06.937Z",
+                      "startTime": "2026-11-27T21:34:42.754Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -393,12 +393,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1591,
+                      "duration": 4003,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:07.018Z",
+                      "startTime": "2026-11-27T21:34:42.835Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -438,12 +438,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1748,
+                      "duration": 3193,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:08.634Z",
+                      "startTime": "2026-11-27T21:34:46.860Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -483,12 +483,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1328,
+                      "duration": 2548,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:10.404Z",
+                      "startTime": "2026-11-27T21:34:50.071Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -528,12 +528,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1132,
+                      "duration": 3097,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:11.750Z",
+                      "startTime": "2026-11-27T21:34:52.640Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -573,12 +573,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1019,
+                      "duration": 2232,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:12.909Z",
+                      "startTime": "2026-11-27T21:34:55.752Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -618,12 +618,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1022,
+                      "duration": 1958,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:13.951Z",
+                      "startTime": "2026-11-27T21:34:58.001Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -663,12 +663,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1357,
+                      "duration": 3178,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:14.990Z",
+                      "startTime": "2026-11-27T21:34:59.980Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -708,12 +708,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1071,
+                      "duration": 2278,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-11-27T21:23:16.373Z",
+                      "startTime": "2026-11-27T21:35:03.177Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -763,12 +763,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 32,
+                  "duration": 39,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-27T21:23:17.478Z",
+                  "startTime": "2026-11-27T21:35:05.500Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -783,7 +783,7 @@
         },
         {
           "title": "CP-017 La API rechaza un correo mal escrito",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -796,48 +796,18 @@
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 55,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m201\u001b[39m",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n    at C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\e2e\\04-api-validaciones.spec.js:24:22",
-                    "location": {
-                      "file": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\e2e\\04-api-validaciones.spec.js",
-                      "column": 22,
-                      "line": 24
-                    },
-                    "snippet": "\u001b[0m \u001b[90m 22 |\u001b[39m test(\u001b[32m\"CP-017 La API rechaza un correo mal escrito\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ request }) \u001b[33m=>\u001b[39m {\n \u001b[90m 23 |\u001b[39m   \u001b[36mconst\u001b[39m r \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m crear(request\u001b[33m,\u001b[39m { correo\u001b[33m:\u001b[39m \u001b[32m\"mateo@correo\"\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   expect(r\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m\"CP-018 La API rechaza números y símbolos en el nombre\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ request }) \u001b[33m=>\u001b[39m {\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\e2e\\04-api-validaciones.spec.js",
-                        "column": 22,
-                        "line": 24
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m201\u001b[39m\n\n  22 | test(\"CP-017 La API rechaza un correo mal escrito\", async ({ request }) => {\n  23 |   const r = await crear(request, { correo: \"mateo@correo\" });\n> 24 |   expect(r.status()).toBe(400);\n     |                      ^\n  25 | });\n  26 |\n  27 | test(\"CP-018 La API rechaza números y símbolos en el nombre\", async ({ request }) => {\n    at C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\e2e\\04-api-validaciones.spec.js:24:22"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 31,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-27T21:23:17.675Z",
+                  "startTime": "2026-11-27T21:35:05.704Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\04-api-validaciones-CP-017-ab313-chaza-un-correo-mal-escrito-escritorio\\trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\e2e\\04-api-validaciones.spec.js",
-                    "column": 22,
-                    "line": 24
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "f0c0ef53b63432392f40-9d011651321f113425c9",
@@ -858,15 +828,15 @@
               "projectName": "escritorio",
               "results": [
                 {
-                  "workerIndex": 1,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 49,
+                  "duration": 30,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-27T21:23:19.795Z",
+                  "startTime": "2026-11-27T21:35:05.749Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -900,15 +870,15 @@
               "projectName": "movil",
               "results": [
                 {
-                  "workerIndex": 2,
+                  "workerIndex": 1,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1185,
+                  "duration": 3009,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-11-27T21:23:21.945Z",
+                  "startTime": "2026-11-27T21:35:07.857Z",
                   "annotations": [],
                   "attachments": [
                     {
@@ -937,11 +907,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-11-27T21:22:43.056Z",
-    "duration": 40685.157999999996,
-    "expected": 17,
+    "startTime": "2026-11-27T21:34:12.017Z",
+    "duration": 59547.524,
+    "expected": 18,
     "skipped": 0,
-    "unexpected": 1,
+    "unexpected": 0,
     "flaky": 0
   }
 }

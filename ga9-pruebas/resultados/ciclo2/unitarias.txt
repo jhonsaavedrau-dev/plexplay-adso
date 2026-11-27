@@ -1,0 +1,19 @@
+
+ RUN  v3.2.4 C:/Users/jhons/OneDrive/Desktop/PROYECTOS/plexplay/sena-adso/ga9-pruebas
+
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-01 acepta un estudiante con todos los datos correctos 4ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-02 exige nombre y apellido 1ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-03 acepta tildes, eñes, apóstrofos y guiones en el nombre 0ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-04 rechaza números y caracteres especiales en el nombre 0ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-05 limita el nombre a 80 caracteres 0ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-06 rechaza correos mal escritos 0ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-07 exige la fecha y que esté en el pasado 0ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-08 exige elegir un grupo 0ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-09 reporta todos los errores a la vez 0ms
+ ✓ unitarias/validar.test.js > validar(): formulario de estudiante > UT-10 rechaza la fecha de hoy como fecha de nacimiento 0ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed (10)
+   Start at  16:36:00
+   Duration  1.00s (transform 55ms, setup 0ms, collect 100ms, tests 8ms, environment 0ms, prepare 345ms)
+

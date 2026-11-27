@@ -33,6 +33,8 @@ public class Estudiante {
 
     @NotBlank(message = "El correo es obligatorio.")
     @Email(message = "El correo no tiene un formato válido.")
+    // @Email acepta "nombre@dominio" sin extensión; se exige la misma regla del formulario (DEF-002, GA9)
+    @Pattern(regexp = "^[^\\s@]+@[^\\s@]+\\.[A-Za-z]{2,}$", message = "El correo no tiene un formato válido.")
     @Size(max = 100, message = "El correo admite máximo 100 caracteres.")
     @Column(nullable = false, unique = true, length = 100)
     private String correo;

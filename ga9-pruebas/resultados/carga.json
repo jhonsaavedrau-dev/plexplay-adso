@@ -1,26 +1,26 @@
 [
   {
     "conexiones": 10,
-    "peticiones": 6874,
-    "porSegundo": 458,
-    "latenciaPromedioMs": 64.22,
-    "latenciaP99Ms": 205,
-    "errores": 15
+    "peticiones": 5827,
+    "porSegundo": 388,
+    "latenciaPromedioMs": 25.28,
+    "latenciaP99Ms": 117,
+    "errores": 0
   },
   {
     "conexiones": 25,
-    "peticiones": 40469,
-    "porSegundo": 2698,
-    "latenciaPromedioMs": 64.95,
-    "latenciaP99Ms": 172,
-    "errores": 328
+    "peticiones": 49876,
+    "porSegundo": 3326,
+    "latenciaPromedioMs": 7.04,
+    "latenciaP99Ms": 35,
+    "errores": 0
   },
   {
     "conexiones": 50,
-    "peticiones": 54145,
-    "porSegundo": 3610,
-    "latenciaPromedioMs": 79.35,
-    "latenciaP99Ms": 189,
-    "errores": 499
+    "peticiones": 56398,
+    "porSegundo": 3761,
+    "latenciaPromedioMs": 12.85,
+    "latenciaP99Ms": 35,
+    "errores": 0
   }
 ]
