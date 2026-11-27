@@ -30,5 +30,5 @@ Thumbs.db
 local.properties
 .gradle/
 *.apk
-!entregables/*.apk
+!**/entregables/*.apk
 captures/
