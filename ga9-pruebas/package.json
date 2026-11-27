@@ -1,0 +1,18 @@
+{
+  "name": "plexplay-ga9-pruebas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GA9-220501096: pruebas de software del panel docente de PLEX PLAY (E2E, unitarias y de carga)",
+  "type": "module",
+  "scripts": {
+    "e2e": "playwright test",
+    "unitarias": "vitest run",
+    "carga": "node carga/carga.js",
+    "reporte": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "autocannon": "8.0.0",
+    "vitest": "3.2.4"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "conexiones": 10,
+    "peticiones": 6874,
+    "porSegundo": 458,
+    "latenciaPromedioMs": 64.22,
+    "latenciaP99Ms": 205,
+    "errores": 15
+  },
+  {
+    "conexiones": 25,
+    "peticiones": 40469,
+    "porSegundo": 2698,
+    "latenciaPromedioMs": 64.95,
+    "latenciaP99Ms": 172,
+    "errores": 328
+  },
+  {
+    "conexiones": 50,
+    "peticiones": 54145,
+    "porSegundo": 3610,
+    "latenciaPromedioMs": 79.35,
+    "latenciaP99Ms": 189,
+    "errores": 499
+  }
+]

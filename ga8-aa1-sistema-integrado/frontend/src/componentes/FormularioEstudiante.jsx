@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 const VACIO = { nombreCompleto: "", correo: "", fechaNacimiento: "", idGrupo: "" };
 
 /** Reglas de validación del lado del cliente (las mismas que valida la API). */
-function validar(d) {
+export function validar(d) {
   const errores = {};
   if (!/^[\p{L}][\p{L} '-]*\s[\p{L} '-]+$/u.test(d.nombreCompleto.trim())) {
     errores.nombreCompleto = "Escribe nombre y apellido, solo con letras.";

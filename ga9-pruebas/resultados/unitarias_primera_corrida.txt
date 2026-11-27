@@ -1,0 +1,43 @@
+
+ RUN  v3.2.4 C:/Users/jhons/OneDrive/Desktop/PROYECTOS/plexplay/sena-adso/ga9-pruebas
+
+ ❯ unitarias/validar.test.js (10 tests | 1 failed) 13ms
+   ✓ validar(): formulario de estudiante > UT-01 acepta un estudiante con todos los datos correctos 2ms
+   ✓ validar(): formulario de estudiante > UT-02 exige nombre y apellido 1ms
+   ✓ validar(): formulario de estudiante > UT-03 acepta tildes, eñes, apóstrofos y guiones en el nombre 0ms
+   ✓ validar(): formulario de estudiante > UT-04 rechaza números y caracteres especiales en el nombre 0ms
+   ✓ validar(): formulario de estudiante > UT-05 limita el nombre a 80 caracteres 0ms
+   ✓ validar(): formulario de estudiante > UT-06 rechaza correos mal escritos 0ms
+   ✓ validar(): formulario de estudiante > UT-07 exige la fecha y que esté en el pasado 0ms
+   ✓ validar(): formulario de estudiante > UT-08 exige elegir un grupo 0ms
+   ✓ validar(): formulario de estudiante > UT-09 reporta todos los errores a la vez 0ms
+   × validar(): formulario de estudiante > UT-10 rechaza la fecha de hoy como fecha de nacimiento 9ms
+     → expected undefined to be 'La fecha debe estar en el pasado.' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  unitarias/validar.test.js > validar(): formulario de estudiante > UT-10 rechaza la fecha de hoy como fecha de nacimiento
+AssertionError: expected undefined to be 'La fecha debe estar en el pasado.' // Object.is equality
+
+- Expected: 
+"La fecha debe estar en el pasado."
+
++ Received: 
+undefined
+
+ ❯ unitarias/validar.test.js:44:76
+     42|     const hoy = new Date();
+     43|     const local = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).p…
+     44|     expect(validar({ ...valido, fechaNacimiento: local }).fechaNacimie…
+       |                                                                            ^
+     45|   });
+     46| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 passed (10)
+   Start at  16:21:38
+   Duration  958ms (transform 57ms, setup 0ms, collect 93ms, tests 13ms, environment 0ms, prepare 347ms)
+

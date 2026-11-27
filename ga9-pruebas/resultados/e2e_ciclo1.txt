@@ -1,0 +1,50 @@
+
+Running 18 tests using 1 worker
+
+  ok  1 [escritorio] › e2e\01-autenticacion.spec.js:5:3 › Autenticación › CP-001 Inicio de sesión con datos correctos (1.9s)
+  ok  2 [escritorio] › e2e\01-autenticacion.spec.js:12:3 › Autenticación › CP-002 Inicio de sesión con contraseña incorrecta (948ms)
+  ok  3 [escritorio] › e2e\01-autenticacion.spec.js:26:3 › Autenticación › CP-003 Inicio de sesión con campos vacíos (717ms)
+  ok  4 [escritorio] › e2e\01-autenticacion.spec.js:37:3 › Autenticación › CP-012 Cerrar sesión invalida el token (1.2s)
+  ok  5 [escritorio] › e2e\01-autenticacion.spec.js:56:3 › Autenticación › CP-013 La sesión se mantiene al recargar la página (1.2s)
+  ok  6 [escritorio] › e2e\01-autenticacion.spec.js:67:3 › Autenticación › CP-014 La API rechaza peticiones sin token (37ms)
+  ok  7 [escritorio] › e2e\02-estudiantes.spec.js:19:3 › Estudiantes › CP-004 Registrar un estudiante con datos válidos (1.6s)
+  ok  8 [escritorio] › e2e\02-estudiantes.spec.js:40:3 › Estudiantes › CP-005 Validaciones del formulario de estudiante (1.7s)
+  ok  9 [escritorio] › e2e\02-estudiantes.spec.js:62:3 › Estudiantes › CP-006 No permite repetir el correo de otro estudiante (1.3s)
+  ok 10 [escritorio] › e2e\02-estudiantes.spec.js:79:3 › Estudiantes › CP-007 Editar un estudiante (1.1s)
+  ok 11 [escritorio] › e2e\02-estudiantes.spec.js:105:3 › Estudiantes › CP-008 Filtrar estudiantes por grupo (1.0s)
+  ok 12 [escritorio] › e2e\02-estudiantes.spec.js:118:3 › Estudiantes › CP-009 Buscar estudiantes por nombre o correo (1.0s)
+  ok 13 [escritorio] › e2e\02-estudiantes.spec.js:131:3 › Estudiantes › CP-010 Consultar el progreso de un estudiante (1.4s)
+  ok 14 [escritorio] › e2e\02-estudiantes.spec.js:153:3 › Estudiantes › CP-011 Eliminar un estudiante (1.1s)
+  ok 15 [escritorio] › e2e\04-api-validaciones.spec.js:26:1 › CP-016 La API rechaza una fecha de nacimiento futura (32ms)
+  x  16 [escritorio] › e2e\04-api-validaciones.spec.js:34:1 › CP-017 La API rechaza un correo mal escrito (55ms)
+  ok 17 [escritorio] › e2e\04-api-validaciones.spec.js:42:1 › CP-018 La API rechaza números y símbolos en el nombre (49ms)
+  ok 18 [movil] › e2e\03-movil.spec.js:4:1 › CP-015 El panel se adapta a la pantalla de un celular (1.2s)
+
+
+  1) [escritorio] › e2e\04-api-validaciones.spec.js:34:1 › CP-017 La API rechaza un correo mal escrito 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 400
+    Received: 201
+
+      22 | test("CP-017 La API rechaza un correo mal escrito", async ({ request }) => {
+      23 |   const r = await crear(request, { correo: "mateo@correo" });
+    > 24 |   expect(r.status()).toBe(400);
+         |                      ^
+      25 | });
+      26 |
+      27 | test("CP-018 La API rechaza números y símbolos en el nombre", async ({ request }) => {
+        at C:\Users\jhons\OneDrive\Desktop\PROYECTOS\plexplay\sena-adso\ga9-pruebas\e2e\04-api-validaciones.spec.js:24:22
+
+    attachment #1: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\04-api-validaciones-CP-017-ab313-chaza-un-correo-mal-escrito-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\04-api-validaciones-CP-017-ab313-chaza-un-correo-mal-escrito-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [escritorio] › e2e\04-api-validaciones.spec.js:34:1 › CP-017 La API rechaza un correo mal escrito 
+  17 passed (40.7s)
