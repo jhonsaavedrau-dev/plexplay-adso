@@ -1,0 +1,30 @@
+# Servicios de PLEX PLAY en contenedores (GA10-AA5)
+name: plexplay
+services:
+  db:
+    image: mysql:8.4
+    container_name: plexplay-db
+    environment:
+      MYSQL_ROOT_PASSWORD: RaizSena2026   # solo para esta prueba
+      TZ: America/Bogota
+    volumes:
+      - datos-mysql:/var/lib/mysql
+      - ../comun/plexplay.sql:/docker-entrypoint-initdb.d/01-plexplay.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-pRaizSena2026"]
+      interval: 5s
+      retries: 30
+  web:
+    build:
+      context: ..
+      dockerfile: contenedores/Dockerfile
+    container_name: plexplay-web
+    environment:
+      DB_HOST: db
+    ports:
+      - "8081:80"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  datos-mysql:

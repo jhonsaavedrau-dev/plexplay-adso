@@ -1,0 +1,50 @@
+name: GA10-AA5 VM y contenedores
+on:
+  workflow_dispatch:
+  push:
+    paths: ["ga10-implantacion/**", ".github/workflows/ga10-vm-contenedores.yml"]
+jobs:
+  maquina-virtual:
+    name: "1. Virtualización: Ubuntu + Apache + MySQL en QEMU/KVM"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Habilitar KVM e instalar QEMU
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          sudo apt-get update -q && sudo apt-get install -y -q qemu-system-x86 qemu-utils cloud-image-utils
+          qemu-system-x86_64 --version | head -1; ls -l /dev/kvm
+      - name: Crear la máquina virtual con cloud-init
+        run: ga10-implantacion/vm/crear-vm.sh
+      - name: Probar servicios de la VM
+        run: ga10-implantacion/vm/probar-vm.sh | tee ga10-implantacion/vm/trabajo/pruebas-vm.txt
+      - name: Guardar evidencias
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-vm
+          path: |
+            ga10-implantacion/vm/trabajo/pruebas-vm.txt
+            ga10-implantacion/vm/trabajo/consola-vm.log
+            ga10-implantacion/vm/trabajo/user-data
+  contenedores:
+    name: "2. Contenedores: Ubuntu + Apache y MySQL con Docker Compose"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versiones de Docker
+        run: docker --version && docker compose version
+      - name: Construir y levantar los contenedores
+        working-directory: ga10-implantacion/contenedores
+        run: docker compose up -d --build --wait
+      - name: Probar servicios de los contenedores
+        run: ga10-implantacion/contenedores/probar-contenedores.sh | tee pruebas-contenedores.txt
+      - name: Guardar evidencias
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-contenedores
+          path: pruebas-contenedores.txt
