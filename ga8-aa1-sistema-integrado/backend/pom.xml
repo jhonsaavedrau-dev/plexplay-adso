@@ -69,6 +69,33 @@
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-maven-plugin</artifactId>
       </plugin>
+      <!-- GA11: cobertura de pruebas (mvn verify genera target/site/jacoco) -->
+      <plugin>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>0.8.13</version>
+        <executions>
+          <execution><id>agente</id><goals><goal>prepare-agent</goal></goals></execution>
+          <execution><id>reporte</id><phase>verify</phase><goals><goal>report</goal></goals></execution>
+        </executions>
+      </plugin>
+      <!-- GA11: análisis estático (mvn pmd:check pmd:cpd-check) con las reglas «quickstart» de PMD -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-pmd-plugin</artifactId>
+        <version>3.26.0</version>
+        <configuration>
+          <rulesets><ruleset>/rulesets/java/quickstart.xml</ruleset></rulesets>
+          <targetJdk>17</targetJdk>
+          <printFailingErrors>true</printFailingErrors>
+          <minimumTokens>60</minimumTokens>
+        </configuration>
+        <dependencies>
+          <!-- PMD 7.17 entiende las clases de Java 25 -->
+          <dependency><groupId>net.sourceforge.pmd</groupId><artifactId>pmd-core</artifactId><version>7.17.0</version></dependency>
+          <dependency><groupId>net.sourceforge.pmd</groupId><artifactId>pmd-java</artifactId><version>7.17.0</version></dependency>
+        </dependencies>
+      </plugin>
     </plugins>
   </build>
 </project>
