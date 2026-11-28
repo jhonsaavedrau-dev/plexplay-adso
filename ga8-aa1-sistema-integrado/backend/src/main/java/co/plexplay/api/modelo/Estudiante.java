@@ -14,6 +14,7 @@ import jakarta.validation.constraints.Past;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 import java.time.LocalDate;
+import java.util.Locale;
 
 /** Estudiante inscrito en un grupo. */
 @Entity
@@ -52,7 +53,7 @@ public class Estudiante {
     public String getNombreCompleto() { return nombreCompleto; }
     public void setNombreCompleto(String nombreCompleto) { this.nombreCompleto = nombreCompleto == null ? null : nombreCompleto.trim(); }
     public String getCorreo() { return correo; }
-    public void setCorreo(String correo) { this.correo = correo == null ? null : correo.trim().toLowerCase(); }
+    public void setCorreo(String correo) { this.correo = correo == null ? null : correo.trim().toLowerCase(Locale.ROOT); }
     public LocalDate getFechaNacimiento() { return fechaNacimiento; }
     public void setFechaNacimiento(LocalDate fechaNacimiento) { this.fechaNacimiento = fechaNacimiento; }
     public Grupo getGrupo() { return grupo; }

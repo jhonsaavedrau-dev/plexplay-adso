@@ -15,6 +15,8 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
         description = "Servicios para gestionar grupos, estudiantes, lecciones, intentos y progreso. "
                 + "Primero se inicia sesión en /api/auth/login y el token se envía como «Authorization: Bearer <token>»."))
 @SecurityScheme(name = "token", type = SecuritySchemeType.HTTP, scheme = "bearer")
+// PMD pide un constructor privado, pero Spring necesita instanciar esta clase de configuración.
+@SuppressWarnings("PMD.UseUtilityClass")
 public class ApiAplicacion {
 
     public static void main(String[] args) {

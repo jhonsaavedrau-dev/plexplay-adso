@@ -9,6 +9,8 @@ import java.util.Optional;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 /** Repositorios Spring Data JPA de la API (las consultas salen del nombre del método). */
+// Clase contenedora de tipos anidados (records, interfaces o excepciones): no necesita métodos estáticos.
+@SuppressWarnings("PMD.MissingStaticMethodInNonInstantiatableClass")
 public final class Repositorios {
 
     private Repositorios() {

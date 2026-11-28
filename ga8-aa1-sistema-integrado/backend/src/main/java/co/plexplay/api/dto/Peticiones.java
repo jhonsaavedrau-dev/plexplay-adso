@@ -10,6 +10,8 @@ import jakarta.validation.constraints.Size;
 import java.time.LocalDate;
 
 /** Cuerpos JSON de entrada con sus validaciones. */
+// Clase contenedora de tipos anidados (records, interfaces o excepciones): no necesita métodos estáticos.
+@SuppressWarnings("PMD.MissingStaticMethodInNonInstantiatableClass")
 public final class Peticiones {
 
     private Peticiones() {

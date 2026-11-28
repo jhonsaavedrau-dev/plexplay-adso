@@ -1,0 +1,24 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.dto,Peticiones.EstudianteDatos,0,15,0,0,0,1,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.dto,Peticiones.IntentoDatos,0,18,0,0,0,1,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.dto,Respuesta,0,26,0,0,0,3,0,3,0,3
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.dto,Peticiones.Registro,0,12,0,0,0,1,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.dto,Peticiones.Login,0,9,0,0,0,1,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.seguridad,DocenteDemo,0,14,0,0,0,5,0,2,0,2
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.seguridad,AutenticacionServicio,8,230,3,17,2,48,3,16,0,9
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.seguridad,Usuario,3,44,0,0,1,14,1,12,1,12
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.seguridad,AutenticacionServicio.Resultado,0,21,0,0,0,1,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.seguridad,FiltroToken,2,127,1,7,1,22,1,7,0,4
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.seguridad,AutenticacionServicio.Login,0,12,0,0,0,1,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.seguridad,Sesion,3,21,0,0,1,9,1,4,1,4
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.modelo,Grupo,2,34,1,1,0,9,1,9,0,9
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.modelo,Leccion,4,65,2,2,0,17,2,17,0,17
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.modelo,Estudiante,8,42,2,2,1,10,3,10,1,10
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.modelo,Intento,4,53,1,3,1,13,2,14,1,13
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.servicio,ErroresNegocio.Conflicto,0,4,0,0,0,2,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.servicio,ErroresNegocio.NoEncontrado,0,4,0,0,0,2,0,1,0,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.servicio,PanelServicio,18,445,6,22,2,74,7,38,1,30
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api,ApiAplicacion,5,3,0,0,2,1,1,1,1,1
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.controlador,AutenticacionControlador,0,119,0,3,0,22,0,9,0,7
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.controlador,ManejadorErrores,0,73,0,0,0,10,0,8,0,8
+PLEX PLAY - Panel docente (sistema integrado),co.plexplay.api.controlador,PanelControlador,0,172,0,2,0,29,0,21,0,20

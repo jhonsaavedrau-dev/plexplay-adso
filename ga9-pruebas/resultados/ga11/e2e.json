@@ -1,0 +1,917 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\playwright.config.js",
+    "rootDir": "C:/Users/jhons/OneDrive/Desktop/PROYECTOS/plexplay/sena-adso/ga9-pruebas/e2e",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reporte-html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "resultados/e2e.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/jhons/OneDrive/Desktop/PROYECTOS/plexplay/sena-adso/ga9-pruebas/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "escritorio",
+        "name": "escritorio",
+        "testDir": "C:/Users/jhons/OneDrive/Desktop/PROYECTOS/plexplay/sena-adso/ga9-pruebas/e2e",
+        "testIgnore": [
+          "/movil/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/jhons/OneDrive/Desktop/PROYECTOS/plexplay/sena-adso/ga9-pruebas/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "movil",
+        "name": "movil",
+        "testDir": "C:/Users/jhons/OneDrive/Desktop/PROYECTOS/plexplay/sena-adso/ga9-pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/movil/"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 1,
+    "webServer": {
+      "command": "java -jar ../ga8-aa1-sistema-integrado/backend/target/plexplay-panel-docente-1.0.0.jar",
+      "url": "http://localhost:8084/",
+      "reuseExistingServer": false,
+      "timeout": 90000
+    }
+  },
+  "suites": [
+    {
+      "title": "01-autenticacion.spec.js",
+      "file": "01-autenticacion.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Autenticación",
+          "file": "01-autenticacion.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "CP-001 Inicio de sesión con datos correctos",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1510,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:38.573Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-a1677--sesión-con-datos-correctos-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-a1677--sesión-con-datos-correctos-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ad971b97cb1e4cbac659-22cc6266c7c01f172521",
+              "file": "01-autenticacion.spec.js",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "CP-002 Inicio de sesión con contraseña incorrecta",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 643,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:40.420Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-cf739-n-con-contraseña-incorrecta-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-cf739-n-con-contraseña-incorrecta-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ad971b97cb1e4cbac659-49749ce1bf2402853aea",
+              "file": "01-autenticacion.spec.js",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "CP-003 Inicio de sesión con campos vacíos",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 484,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:41.081Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-8bfac-de-sesión-con-campos-vacíos-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-8bfac-de-sesión-con-campos-vacíos-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ad971b97cb1e4cbac659-4633d21699dd84486905",
+              "file": "01-autenticacion.spec.js",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "CP-012 Cerrar sesión invalida el token",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 799,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:41.575Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-7d203-ar-sesión-invalida-el-token-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-7d203-ar-sesión-invalida-el-token-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ad971b97cb1e4cbac659-3b3d3a6603a33339a9ef",
+              "file": "01-autenticacion.spec.js",
+              "line": 37,
+              "column": 3
+            },
+            {
+              "title": "CP-013 La sesión se mantiene al recargar la página",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 692,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:42.382Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-12582-tiene-al-recargar-la-página-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\01-autenticacion-Autentica-12582-tiene-al-recargar-la-página-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ad971b97cb1e4cbac659-2da8ea17b6a471af1440",
+              "file": "01-autenticacion.spec.js",
+              "line": 56,
+              "column": 3
+            },
+            {
+              "title": "CP-014 La API rechaza peticiones sin token",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:43.082Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ad971b97cb1e4cbac659-ffe3af83c02901317696",
+              "file": "01-autenticacion.spec.js",
+              "line": 67,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-estudiantes.spec.js",
+      "file": "02-estudiantes.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Estudiantes",
+          "file": "02-estudiantes.spec.js",
+          "line": 18,
+          "column": 15,
+          "specs": [
+            {
+              "title": "CP-004 Registrar un estudiante con datos válidos",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1050,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:43.114Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-06b53-studiante-con-datos-válidos-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-06b53-studiante-con-datos-válidos-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-d137fb0c96fd655f3369",
+              "file": "02-estudiantes.spec.js",
+              "line": 19,
+              "column": 3
+            },
+            {
+              "title": "CP-005 Validaciones del formulario de estudiante",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 896,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:44.173Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-0a204-el-formulario-de-estudiante-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-0a204-el-formulario-de-estudiante-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-1a7b90efbe250c5150f8",
+              "file": "02-estudiantes.spec.js",
+              "line": 40,
+              "column": 3
+            },
+            {
+              "title": "CP-006 No permite repetir el correo de otro estudiante",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 919,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:45.078Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-1dccf-l-correo-de-otro-estudiante-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-1dccf-l-correo-de-otro-estudiante-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-0727f9100454065d2699",
+              "file": "02-estudiantes.spec.js",
+              "line": 62,
+              "column": 3
+            },
+            {
+              "title": "CP-007 Editar un estudiante",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 918,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:46.008Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-CP-007-Editar-un-estudiante-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-CP-007-Editar-un-estudiante-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-47919e53a631859083c2",
+              "file": "02-estudiantes.spec.js",
+              "line": 79,
+              "column": 3
+            },
+            {
+              "title": "CP-008 Filtrar estudiantes por grupo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 968,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:46.933Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-44773-ltrar-estudiantes-por-grupo-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-44773-ltrar-estudiantes-por-grupo-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-0c76ea4f805b29c6a862",
+              "file": "02-estudiantes.spec.js",
+              "line": 105,
+              "column": 3
+            },
+            {
+              "title": "CP-009 Buscar estudiantes por nombre o correo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 635,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:47.908Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-6a159-diantes-por-nombre-o-correo-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-6a159-diantes-por-nombre-o-correo-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-9a32bef76273cb0d47ff",
+              "file": "02-estudiantes.spec.js",
+              "line": 118,
+              "column": 3
+            },
+            {
+              "title": "CP-010 Consultar el progreso de un estudiante",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 852,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:48.551Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-b51f3-l-progreso-de-un-estudiante-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-b51f3-l-progreso-de-un-estudiante-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-36cea4c417ccda009adc",
+              "file": "02-estudiantes.spec.js",
+              "line": 131,
+              "column": 3
+            },
+            {
+              "title": "CP-011 Eliminar un estudiante",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "escritorio",
+                  "projectName": "escritorio",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 803,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-28T01:14:49.410Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-CP-011-Eliminar-un-estudiante-escritorio\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\02-estudiantes-Estudiantes-CP-011-Eliminar-un-estudiante-escritorio\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "de5e702e13486e3e045d-bd377d03de246bff9b80",
+              "file": "02-estudiantes.spec.js",
+              "line": 153,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "04-api-validaciones.spec.js",
+      "file": "04-api-validaciones.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "CP-016 La API rechaza una fecha de nacimiento futura",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "escritorio",
+              "projectName": "escritorio",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T01:14:50.227Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f0c0ef53b63432392f40-a0522dc1296d58ffd45a",
+          "file": "04-api-validaciones.spec.js",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "CP-017 La API rechaza un correo mal escrito",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "escritorio",
+              "projectName": "escritorio",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T01:14:50.344Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f0c0ef53b63432392f40-9d011651321f113425c9",
+          "file": "04-api-validaciones.spec.js",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "CP-018 La API rechaza números y símbolos en el nombre",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "escritorio",
+              "projectName": "escritorio",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T01:14:50.364Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f0c0ef53b63432392f40-af396e1cde6298cff508",
+          "file": "04-api-validaciones.spec.js",
+          "line": 42,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "03-movil.spec.js",
+      "file": "03-movil.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "CP-015 El panel se adapta a la pantalla de un celular",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "movil",
+              "projectName": "movil",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 799,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T01:14:51.506Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\03-movil-CP-015-El-panel-s-cf0e9-a-la-pantalla-de-un-celular-movil\\test-finished-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga9-pruebas\\test-results\\03-movil-CP-015-El-panel-s-cf0e9-a-la-pantalla-de-un-celular-movil\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "86a4b55747eff77db5ad-7efed90c8f5c8f5de49b",
+          "file": "03-movil.spec.js",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T01:14:30.795Z",
+    "duration": 22043.013000000003,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

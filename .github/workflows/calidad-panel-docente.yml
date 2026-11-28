@@ -1,0 +1,79 @@
+# GA11 (ajuste técnico del proceso): verificación automática de calidad del panel docente.
+# Corre en cada cambio del sistema integrado o de sus pruebas y bloquea el cambio si algo falla.
+name: Calidad del panel docente
+on:
+  workflow_dispatch:
+  push:
+    paths: ["ga8-aa1-sistema-integrado/**", "ga9-pruebas/**", ".github/workflows/calidad-panel-docente.yml"]
+  pull_request:
+    paths: ["ga8-aa1-sistema-integrado/**", "ga9-pruebas/**"]
+
+jobs:
+  backend:
+    name: "1. Backend: pruebas, cobertura y análisis estático"
+    runs-on: ubuntu-24.04
+    defaults: { run: { working-directory: ga8-aa1-sistema-integrado/backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "21", cache: maven }
+      - name: Pruebas JUnit con cobertura JaCoCo
+        run: mvn -B verify
+      - name: Umbral de cobertura (líneas >= 90 %, ramas >= 70 %)
+        run: |
+          python3 - <<'EOF'
+          import csv
+          r = list(csv.DictReader(open("target/site/jacoco/jacoco.csv")))
+          def pct(k):
+              c = sum(int(x[k + "_COVERED"]) for x in r); m = sum(int(x[k + "_MISSED"]) for x in r)
+              return 100 * c / (c + m)
+          l, b = pct("LINE"), pct("BRANCH")
+          print(f"Líneas {l:.1f} %  ·  Ramas {b:.1f} %")
+          assert l >= 90 and b >= 70, "La cobertura bajó del umbral acordado"
+          EOF
+      - name: PMD (reglas quickstart) y CPD (código duplicado)
+        run: mvn -B pmd:check pmd:cpd-check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reportes-backend
+          path: |
+            ga8-aa1-sistema-integrado/backend/target/site/jacoco/
+            ga8-aa1-sistema-integrado/backend/target/pmd.xml
+            ga8-aa1-sistema-integrado/backend/target/cpd.xml
+
+  unitarias:
+    name: "2. Front-end: pruebas unitarias con cobertura"
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm ci
+        working-directory: ga8-aa1-sistema-integrado/frontend
+      - run: npm ci && npm run cobertura
+        working-directory: ga9-pruebas
+
+  e2e:
+    name: "3. Extremo a extremo con Playwright"
+    needs: [backend, unitarias]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "21", cache: maven }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Construir el sistema integrado (front-end dentro del JAR)
+        run: |
+          cd ga8-aa1-sistema-integrado/frontend && npm ci && npm run build
+          cd ../backend && mvn -B -q package -DskipTests
+      - name: Instalar Playwright
+        working-directory: ga9-pruebas
+        run: npm ci && npx playwright install --with-deps chromium
+      - name: 22 casos de prueba (escritorio y móvil)
+        working-directory: ga9-pruebas
+        run: npx playwright test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: reporte-e2e, path: ga9-pruebas/reporte-html/ }

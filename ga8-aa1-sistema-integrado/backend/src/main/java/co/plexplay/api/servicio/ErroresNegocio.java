@@ -1,6 +1,8 @@
 package co.plexplay.api.servicio;
 
 /** Excepciones del negocio; el manejador global las convierte en códigos HTTP. */
+// Clase contenedora de tipos anidados (records, interfaces o excepciones): no necesita métodos estáticos.
+@SuppressWarnings("PMD.MissingStaticMethodInNonInstantiatableClass")
 public final class ErroresNegocio {
 
     private ErroresNegocio() {

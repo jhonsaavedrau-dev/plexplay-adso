@@ -7,11 +7,13 @@
   "scripts": {
     "e2e": "playwright test",
     "unitarias": "vitest run",
+    "cobertura": "vitest run --coverage",
     "carga": "node carga/carga.js",
     "reporte": "playwright show-report"
   },
   "devDependencies": {
     "@playwright/test": "1.57.0",
+    "@vitest/coverage-v8": "3.2.4",
     "autocannon": "8.0.0",
     "vitest": "3.2.4"
   }

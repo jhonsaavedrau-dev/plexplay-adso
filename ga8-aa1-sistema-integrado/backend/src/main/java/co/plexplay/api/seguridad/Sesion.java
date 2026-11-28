@@ -24,6 +24,7 @@ public class Sesion {
     private Instant expira;
 
     protected Sesion() {
+        // Constructor vacío que exige JPA para crear la entidad al leerla de la base.
     }
 
     public Sesion(String hashToken, Usuario usuario, Instant expira) {

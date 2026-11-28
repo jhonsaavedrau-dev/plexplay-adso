@@ -7,6 +7,8 @@ import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 
 /** Repositorios de usuarios y sesiones. */
+// Clase contenedora de tipos anidados (records, interfaces o excepciones): no necesita métodos estáticos.
+@SuppressWarnings("PMD.MissingStaticMethodInNonInstantiatableClass")
 public final class Repositorios {
 
     private Repositorios() {

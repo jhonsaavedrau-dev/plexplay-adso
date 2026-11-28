@@ -1,0 +1,3 @@
+{"total": {"lines":{"total":69,"covered":19,"skipped":0,"pct":27.53},"statements":{"total":69,"covered":19,"skipped":0,"pct":27.53},"functions":{"total":3,"covered":2,"skipped":0,"pct":66.66},"branches":{"total":10,"covered":10,"skipped":0,"pct":100},"branchesTrue":{"total":0,"covered":0,"skipped":0,"pct":"Unknown"}}
+,"C:\\Users\\jhons\\OneDrive\\Desktop\\PROYECTOS\\plexplay\\sena-adso\\ga8-aa1-sistema-integrado\\frontend\\src\\componentes\\FormularioEstudiante.jsx": {"lines":{"total":69,"covered":19,"skipped":0,"pct":27.53},"functions":{"total":3,"covered":2,"skipped":0,"pct":66.66},"statements":{"total":69,"covered":19,"skipped":0,"pct":27.53},"branches":{"total":10,"covered":10,"skipped":0,"pct":100}}
+}
